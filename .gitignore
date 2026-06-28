@@ -1,0 +1,11 @@
+# Compiled class files
+out/
+
+# IDE folders
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

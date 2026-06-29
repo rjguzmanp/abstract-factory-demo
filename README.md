@@ -19,8 +19,14 @@ Key types:
 From the repository root, compile and run with the JDK:
 
 ```powershell
-javac -d out src\main\java\com\example\abstractfactory\*.java
-java -cp out com.example.abstractfactory.Main
+# Remove old compiled class files from previous builds
+Get-ChildItem -Recurse -File -Include *.class | Remove-Item -Force
+
+# Compile all Java source files under the abstractfactory package
+javac -d out $(Get-ChildItem -Recurse -Path src\main\java\com\example\abstractfactory -Filter *.java | ForEach-Object { $_.FullName })
+
+# Run the main application from the compiled output folder
+java -cp out com.example.abstractfactory.app.Main
 ```
 
 Expected output when using `WindowsFactory`:

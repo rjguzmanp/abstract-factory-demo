@@ -1,4 +1,4 @@
-package com.example.abstractfactory;
+package com.example.abstractfactory.product;
 
 public interface Button {
     void paint();

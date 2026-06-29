@@ -1,4 +1,6 @@
-package com.example.abstractfactory;
+package com.example.abstractfactory.product.mac;
+
+import com.example.abstractfactory.product.Checkbox;
 
 public class MacCheckbox implements Checkbox {
     @Override

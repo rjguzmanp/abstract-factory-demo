@@ -1,4 +1,8 @@
-package com.example.abstractfactory;
+package com.example.abstractfactory.app;
+
+import com.example.abstractfactory.factory.GUIFactory;
+import com.example.abstractfactory.product.Button;
+import com.example.abstractfactory.product.Checkbox;
 
 public class Application {
     private final Button button;

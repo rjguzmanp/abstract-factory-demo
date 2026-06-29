@@ -1,4 +1,6 @@
-package com.example.abstractfactory;
+package com.example.abstractfactory.product.mac;
+
+import com.example.abstractfactory.product.Button;
 
 public class MacButton implements Button {
     @Override
